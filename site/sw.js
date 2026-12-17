@@ -1,5 +1,5 @@
 /* Digital Plus service worker: offline pages, fast images, push notifications. */
-const V = 'dp-v1';
+const V = 'dp-v9';
 const SHELL = ['/store/', '/store/admin.html', '/assets/docs.js', '/assets/logo.png', '/assets/logo-white.png', '/assets/icons/icon-192.png', '/assets/icons/badge-72.png'];
 const IMG_CACHE = 'dp-img-v1', MAX_IMG = 400;
 
